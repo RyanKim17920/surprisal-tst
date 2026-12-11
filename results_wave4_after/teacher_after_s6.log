@@ -1,0 +1,12 @@
+[surprisal-tst] mode=lm_after target_s=6.0 params=63.69M steps=7629 (phase1=2289, phase2=5340) device=cuda
+  Loading cached surprisal from data_clean/surp_gpt2_1b.fp16.npy...
+  [lm_after] calibrated Cut-AFTER tau=23.803 bits
+  Phase-1 bags built: n_bags=168,147,963 actual_avg_s=5.894 ± 2.336
+  step   762/7629 [P1] train=6.2211 val_ntp=6.1080 raw_toks=294,306,660 (780,566 tok/s)
+  step  1524/7629 [P1] train=6.0367 val_ntp=6.2074 raw_toks=588,419,337 (781,140 tok/s)
+  step  2286/7629 [P1] train=5.8450 val_ntp=6.3590 raw_toks=883,020,868 (781,269 tok/s)
+  step  2289/7629 [P1] train=5.9084 val_ntp=6.3578 raw_toks=884,172,566 (778,315 tok/s)
+  step  3048/7629 [P2] train=4.1145 val_ntp=3.9333 raw_toks=933,914,390 (637,270 tok/s)
+  step  3810/7629 [P2] train=3.8045 val_ntp=3.8076 raw_toks=983,852,822 (547,735 tok/s)
+  step  4572/7629 [P2] train=3.7785 val_ntp=3.7264 raw_toks=1,033,791,254 (486,029 tok/s)
+  step  5334/7629 [P2] train=3.7199 val_ntp=3.6595 raw_toks=1,083,729,686 (440,996 tok/s)

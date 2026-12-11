@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+data*/
+*.bin
+*.npy
+*.pt
+*.ckpt
+.DS_Store
+*.log
+!results_*/*.log

@@ -1,0 +1,14 @@
+[surprisal-tst] mode=fixed target_s=12.0 params=63.69M steps=7629 (phase1=2289, phase2=5340) device=cuda
+  Phase-1 bags built: n_bags=151,595,357 actual_avg_s=12.000 ± 0.001
+  Loading cached surprisal from data_w5/surp_gpt2_1850m.fp16.npy...
+  Teacher-weighted superposition enabled: beta=1.00
+  step   762/7629 [P1] train=6.6631 val_ntp=7.3688 raw_toks=599,261,184 (1,504,750 tok/s)
+  step  1524/7629 [P1] train=6.4866 val_ntp=7.2376 raw_toks=1,198,522,368 (1,507,259 tok/s)
+  step  2286/7629 [P1] train=6.4346 val_ntp=7.1123 raw_toks=1,797,783,552 (1,507,643 tok/s)
+  step  2289/7629 [P1] train=6.3330 val_ntp=7.1594 raw_toks=1,800,142,848 (1,502,397 tok/s)
+  step  3048/7629 [P2] train=3.8732 val_ntp=4.0695 raw_toks=1,849,884,672 (1,195,108 tok/s)
+  step  3810/7629 [P2] train=3.9105 val_ntp=3.8999 raw_toks=1,899,823,104 (1,000,276 tok/s)
+  step  4572/7629 [P2] train=3.7138 val_ntp=3.7888 raw_toks=1,949,761,536 (866,179 tok/s)
+  step  5334/7629 [P2] train=3.3729 val_ntp=3.7214 raw_toks=1,999,699,968 (768,499 tok/s)
+  step  6096/7629 [P2] train=3.3149 val_ntp=3.6666 raw_toks=2,049,638,400 (694,010 tok/s)
+  step  6858/7629 [P2] train=3.5324 val_ntp=3.6283 raw_toks=2,099,576,832 (635,486 tok/s)

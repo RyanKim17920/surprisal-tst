@@ -1,0 +1,11 @@
+[surprisal-tst] mode=hidden_cos_after target_s=3.0 params=63.69M steps=7629 (phase1=2289, phase2=5340) device=cuda
+  [hidden_cos_after] calibrated Cut-AFTER shift thresh=0.5859
+  Phase-1 bags built: n_bags=162,959,743 actual_avg_s=3.044 ± 2.920
+  step   762/7629 [P1] train=5.7634 val_ntp=5.1764 raw_toks=152,159,871 (411,117 tok/s)
+  step  1524/7629 [P1] train=5.3279 val_ntp=4.6805 raw_toks=304,272,558 (412,868 tok/s)
+  step  2286/7629 [P1] train=5.2116 val_ntp=4.5234 raw_toks=456,120,106 (412,109 tok/s)
+  step  2289/7629 [P1] train=5.2659 val_ntp=4.5205 raw_toks=456,714,824 (410,508 tok/s)
+  step  3048/7629 [P2] train=4.0863 val_ntp=3.9150 raw_toks=506,456,648 (350,710 tok/s)
+  step  3810/7629 [P2] train=3.8104 val_ntp=3.8059 raw_toks=556,395,080 (313,161 tok/s)
+  step  4572/7629 [P2] train=3.7853 val_ntp=3.7299 raw_toks=606,333,512 (287,423 tok/s)
+  step  5334/7629 [P2] train=3.7244 val_ntp=3.6669 raw_toks=656,271,944 (268,728 tok/s)

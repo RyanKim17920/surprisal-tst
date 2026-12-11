@@ -1,0 +1,16 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[surprisal-tst] mode=fixed target_s=3.0 params=63.69M steps=7629 (phase1=2289, phase2=5340) device=cuda
+  Phase-1 bags built: n_bags=165,346,428 actual_avg_s=3.000 ± 0.000
+  step   762/7629 [P1] train=5.7356 val_ntp=5.8903 raw_toks=149,815,296 (403,282 tok/s)
+  step  1524/7629 [P1] train=5.3548 val_ntp=5.7848 raw_toks=299,630,592 (403,250 tok/s)
+  step  2286/7629 [P1] train=5.2080 val_ntp=5.7979 raw_toks=449,445,888 (403,478 tok/s)
+  step  2289/7629 [P1] train=5.2729 val_ntp=5.8093 raw_toks=450,035,712 (401,912 tok/s)
+  step  3048/7629 [P2] train=4.0663 val_ntp=3.8843 raw_toks=499,777,536 (343,769 tok/s)
+  step  3810/7629 [P2] train=3.7785 val_ntp=3.7777 raw_toks=549,715,968 (307,287 tok/s)
+  step  4572/7629 [P2] train=3.7593 val_ntp=3.7043 raw_toks=599,654,400 (282,368 tok/s)
+  step  5334/7629 [P2] train=3.7081 val_ntp=3.6417 raw_toks=649,592,832 (264,218 tok/s)
+  step  6096/7629 [P2] train=3.4537 val_ntp=3.5943 raw_toks=699,531,264 (250,462 tok/s)
+  step  6858/7629 [P2] train=3.7647 val_ntp=3.5628 raw_toks=749,469,696 (239,623 tok/s)
+  step  7620/7629 [P2] train=3.5689 val_ntp=3.5450 raw_toks=799,408,128 (230,887 tok/s)
+  step  7629/7629 [P2] train=3.7173 val_ntp=3.5442 raw_toks=799,997,952 (230,507 tok/s)
+DONE: final_val_ntp_loss=3.5442

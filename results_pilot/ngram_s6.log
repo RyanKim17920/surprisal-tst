@@ -1,0 +1,15 @@
+[surprisal-tst] mode=ngram target_s=6.0 params=63.69M steps=7629 (phase1=2289, phase2=5340) device=cuda
+  Phase-1 bags built: n_bags=467,543,017 actual_avg_s=2.120 ± 1.102
+  step   762/7629 [P1] train=6.4455 val_ntp=6.2476 raw_toks=108,863,008 (291,190 tok/s)
+  step  1524/7629 [P1] train=5.7525 val_ntp=5.7340 raw_toks=214,516,044 (286,634 tok/s)
+  step  2286/7629 [P1] train=5.8144 val_ntp=5.7179 raw_toks=320,146,845 (285,101 tok/s)
+  step  2289/7629 [P1] train=5.7672 val_ntp=5.7719 raw_toks=320,558,560 (283,944 tok/s)
+  step  3048/7629 [P2] train=3.7475 val_ntp=3.9464 raw_toks=370,300,384 (251,470 tok/s)
+  step  3810/7629 [P2] train=3.8482 val_ntp=3.8318 raw_toks=420,238,816 (231,225 tok/s)
+  step  4572/7629 [P2] train=3.6673 val_ntp=3.7453 raw_toks=470,177,248 (217,431 tok/s)
+  step  5334/7629 [P2] train=3.3491 val_ntp=3.6873 raw_toks=520,115,680 (207,426 tok/s)
+  step  6096/7629 [P2] train=3.2901 val_ntp=3.6395 raw_toks=570,054,112 (199,865 tok/s)
+  step  6858/7629 [P2] train=3.5125 val_ntp=3.6052 raw_toks=619,992,544 (193,926 tok/s)
+  step  7620/7629 [P2] train=3.2987 val_ntp=3.5858 raw_toks=669,930,976 (189,149 tok/s)
+  step  7629/7629 [P2] train=3.3075 val_ntp=3.5863 raw_toks=670,520,800 (188,858 tok/s)
+DONE: final_val_ntp_loss=3.5863

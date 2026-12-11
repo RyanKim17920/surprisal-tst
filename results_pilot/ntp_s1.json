@@ -1,0 +1,113 @@
+{
+  "mode": "ntp",
+  "target_s": 6.0,
+  "actual_avg_s": 1.0,
+  "phase1_ratio": 0.3,
+  "pool_norm": "mean",
+  "mce_weighting": "bag",
+  "params": 63691264,
+  "total_steps": 7629,
+  "total_raw_tokens": 499974144,
+  "final_val_ntp_loss": 3.5902,
+  "history": [
+    {
+      "step": 762,
+      "phase": 2,
+      "train_loss": 4.7079,
+      "val_ntp_loss": 4.6801,
+      "raw_tokens": 49938432,
+      "wall_sec": 359.89,
+      "raw_tok_per_sec": 138761.8
+    },
+    {
+      "step": 1524,
+      "phase": 2,
+      "train_loss": 4.1698,
+      "val_ntp_loss": 4.1951,
+      "raw_tokens": 99876864,
+      "wall_sec": 705.14,
+      "raw_tok_per_sec": 141641.7
+    },
+    {
+      "step": 2286,
+      "phase": 2,
+      "train_loss": 4.1387,
+      "val_ntp_loss": 3.9995,
+      "raw_tokens": 149815296,
+      "wall_sec": 1050.43,
+      "raw_tok_per_sec": 142623.3
+    },
+    {
+      "step": 3048,
+      "phase": 2,
+      "train_loss": 3.7073,
+      "val_ntp_loss": 3.9023,
+      "raw_tokens": 199753728,
+      "wall_sec": 1395.9,
+      "raw_tok_per_sec": 143100.5
+    },
+    {
+      "step": 3810,
+      "phase": 2,
+      "train_loss": 3.5683,
+      "val_ntp_loss": 3.8171,
+      "raw_tokens": 249692160,
+      "wall_sec": 1741.42,
+      "raw_tok_per_sec": 143384.1
+    },
+    {
+      "step": 4572,
+      "phase": 2,
+      "train_loss": 3.501,
+      "val_ntp_loss": 3.7423,
+      "raw_tokens": 299630592,
+      "wall_sec": 2086.61,
+      "raw_tok_per_sec": 143596.5
+    },
+    {
+      "step": 5334,
+      "phase": 2,
+      "train_loss": 3.3918,
+      "val_ntp_loss": 3.6862,
+      "raw_tokens": 349569024,
+      "wall_sec": 2432.01,
+      "raw_tok_per_sec": 143736.7
+    },
+    {
+      "step": 6096,
+      "phase": 2,
+      "train_loss": 3.3555,
+      "val_ntp_loss": 3.6393,
+      "raw_tokens": 399507456,
+      "wall_sec": 2777.24,
+      "raw_tok_per_sec": 143850.3
+    },
+    {
+      "step": 6858,
+      "phase": 2,
+      "train_loss": 3.4962,
+      "val_ntp_loss": 3.6093,
+      "raw_tokens": 449445888,
+      "wall_sec": 3122.22,
+      "raw_tok_per_sec": 143950.7
+    },
+    {
+      "step": 7620,
+      "phase": 2,
+      "train_loss": 3.3079,
+      "val_ntp_loss": 3.5915,
+      "raw_tokens": 499384320,
+      "wall_sec": 3467.08,
+      "raw_tok_per_sec": 144035.9
+    },
+    {
+      "step": 7629,
+      "phase": 2,
+      "train_loss": 3.75,
+      "val_ntp_loss": 3.5902,
+      "raw_tokens": 499974144,
+      "wall_sec": 3475.67,
+      "raw_tok_per_sec": 143849.9
+    }
+  ]
+}

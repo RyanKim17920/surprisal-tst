@@ -1,0 +1,26 @@
+[surprisal-tst] mode=lm_full target_s=12.0 params=63.69M steps=7629 (phase1=2289, phase2=5340) device=cuda
+  Loading cached surprisal from data/surp_gpt2_full.fp16.npy...
+  Scoring 1,981,157,132 tokens with gpt2 (short_window=None)...
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3070.05it/s]
+  [cuda] 0.1M / 1981.2M (0.10M tok/s)
+  [cuda] 396.2M / 1981.2M (0.34M tok/s)
+  [cuda] 792.5M / 1981.2M (0.34M tok/s)
+  [cuda] 1188.7M / 1981.2M (0.34M tok/s)
+  [cuda] 1584.9M / 1981.2M (0.34M tok/s)
+  [cuda] 1981.2M / 1981.2M (0.34M tok/s)
+  Scored in 5857.3s (338,237 tok/s)
+  Saved float16 surprisal cache to data/surp_gpt2_full.fp16.npy
+  Phase-1 bags built: n_bags=167,352,655 actual_avg_s=11.838 ± 3.760
+  step   762/7629 [P1] train=6.9734 val_ntp=6.9043 raw_toks=590,028,158 (1,575,671 tok/s)
+  step  1524/7629 [P1] train=6.8314 val_ntp=7.0513 raw_toks=1,181,066,333 (1,576,876 tok/s)
+  step  2286/7629 [P1] train=6.7445 val_ntp=6.9761 raw_toks=1,774,311,761 (1,579,172 tok/s)
+  step  2289/7629 [P1] train=6.7089 val_ntp=6.9947 raw_toks=1,776,636,948 (1,573,002 tok/s)
+  step  3048/7629 [P2] train=3.9525 val_ntp=4.1512 raw_toks=1,826,378,772 (1,246,595 tok/s)
+  step  3810/7629 [P2] train=3.9753 val_ntp=3.9617 raw_toks=1,876,317,204 (1,041,137 tok/s)
+  step  4572/7629 [P2] train=3.7570 val_ntp=3.8403 raw_toks=1,926,255,636 (900,342 tok/s)
+  step  5334/7629 [P2] train=3.4194 val_ntp=3.7689 raw_toks=1,976,194,068 (797,919 tok/s)
+  step  6096/7629 [P2] train=3.3580 val_ntp=3.7094 raw_toks=2,026,132,500 (720,097 tok/s)
+  step  6858/7629 [P2] train=3.5718 val_ntp=3.6697 raw_toks=2,076,070,932 (658,945 tok/s)
+  step  7620/7629 [P2] train=3.3656 val_ntp=3.6478 raw_toks=2,126,009,364 (609,606 tok/s)
+  step  7629/7629 [P2] train=3.3695 val_ntp=3.6476 raw_toks=2,126,599,188 (608,314 tok/s)
+DONE: final_val_ntp_loss=3.6476
